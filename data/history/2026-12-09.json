@@ -1,706 +1,706 @@
 {
- "updated_at": "2026-12-09T10:26:33+09:00",
- "chart_time": "2026.12.09 10:00",
+ "updated_at": "2026-12-09T22:34:35+09:00",
+ "chart_time": "2026.12.09 22:00",
  "songs": [
   {
    "rank": 1,
    "song_id": "602290711",
    "title": "꿈꾸던 어른이 되었나요?",
    "artist": "머무르",
-   "likes": 102086
+   "likes": 102672
   },
   {
    "rank": 2,
    "song_id": "4277838",
    "title": "연애의 조건 (Love Options)",
    "artist": "베스티",
-   "likes": 55985
+   "likes": 56395
   },
   {
    "rank": 3,
    "song_id": "603709840",
    "title": "체포하겠어",
    "artist": "아일릿(ILLIT)",
-   "likes": 45409
+   "likes": 45685
   },
   {
    "rank": 4,
-   "song_id": "603382333",
-   "title": "NEON",
-   "artist": "A2O, A2O LITE",
-   "likes": 75568
-  },
-  {
-   "rank": 5,
    "song_id": "603712834",
    "title": "With",
    "artist": "RESCENE (리센느)",
-   "likes": 83628
+   "likes": 83789
+  },
+  {
+   "rank": 5,
+   "song_id": "603382333",
+   "title": "NEON",
+   "artist": "A2O, A2O LITE",
+   "likes": 75694
   },
   {
    "rank": 6,
    "song_id": "37928381",
    "title": "LOVE ATTACK",
    "artist": "RESCENE (리센느)",
-   "likes": 177216
+   "likes": 177272
   },
   {
    "rank": 7,
-   "song_id": "36985781",
-   "title": "생각을 멈추다 보면",
-   "artist": "최유리",
-   "likes": 73571
+   "song_id": "603712835",
+   "title": "백화요란 (Inside Out)",
+   "artist": "RESCENE (리센느)",
+   "likes": 53430
   },
   {
    "rank": 8,
    "song_id": "602862199",
    "title": "퇴사할게여 (Narr. 기안84)",
    "artist": "소연 (SOYEON)",
-   "likes": 66891
+   "likes": 66954
   },
   {
    "rank": 9,
-   "song_id": "603712835",
-   "title": "백화요란 (Inside Out)",
-   "artist": "RESCENE (리센느)",
-   "likes": 53295
+   "song_id": "36985781",
+   "title": "생각을 멈추다 보면",
+   "artist": "최유리",
+   "likes": 73758
   },
   {
    "rank": 10,
    "song_id": "39231685",
    "title": "Deja Vu",
    "artist": "RESCENE (리센느)",
-   "likes": 83827
+   "likes": 83866
   },
   {
    "rank": 11,
-   "song_id": "604028779",
-   "title": "기립 (GiiiRIP)",
-   "artist": "BIGBANG (빅뱅)",
-   "likes": 30369
-  },
-  {
-   "rank": 12,
-   "song_id": "602024048",
-   "title": "갑자기",
-   "artist": "아이오아이 (I.O.I)",
-   "likes": 85238
-  },
-  {
-   "rank": 13,
-   "song_id": "36397952",
-   "title": "Drowning",
-   "artist": "WOODZ",
-   "likes": 314763
-  },
-  {
-   "rank": 14,
-   "song_id": "603448999",
-   "title": "Looks Can Kill",
-   "artist": "IVE (아이브)",
-   "likes": 28262
-  },
-  {
-   "rank": 15,
    "song_id": "602450078",
    "title": "Pretty Girl",
    "artist": "RESCENE (리센느)",
-   "likes": 86178
+   "likes": 86218
+  },
+  {
+   "rank": 12,
+   "song_id": "604028779",
+   "title": "기립 (GiiiRIP)",
+   "artist": "BIGBANG (빅뱅)",
+   "likes": 30472
+  },
+  {
+   "rank": 13,
+   "song_id": "602024048",
+   "title": "갑자기",
+   "artist": "아이오아이 (I.O.I)",
+   "likes": 85262
+  },
+  {
+   "rank": 14,
+   "song_id": "36397952",
+   "title": "Drowning",
+   "artist": "WOODZ",
+   "likes": 314794
+  },
+  {
+   "rank": 15,
+   "song_id": "601807965",
+   "title": "REDRED",
+   "artist": "CORTIS (코르티스)",
+   "likes": 98111
   },
   {
    "rank": 16,
-   "song_id": "604165914",
-   "title": "Love is Blind (Feat. Jung Kook of BTS)",
-   "artist": "코드 쿤스트 (CODE KUNST), 정국",
-   "likes": 33669
+   "song_id": "603448999",
+   "title": "Looks Can Kill",
+   "artist": "IVE (아이브)",
+   "likes": 28322
   },
   {
    "rank": 17,
    "song_id": "602322595",
    "title": "BAD",
    "artist": "ATEEZ(에이티즈)",
-   "likes": 46176
+   "likes": 46249
   },
   {
    "rank": 18,
-   "song_id": "601807965",
-   "title": "REDRED",
-   "artist": "CORTIS (코르티스)",
-   "likes": 98059
+   "song_id": "604165914",
+   "title": "Love is Blind (Feat. Jung Kook of BTS)",
+   "artist": "코드 쿤스트 (CODE KUNST), 정국",
+   "likes": 34228
   },
   {
    "rank": 19,
    "song_id": "603538665",
    "title": "삐그덕 (Feat. 아이유)",
    "artist": "Crush",
-   "likes": 27668
+   "likes": 27779
   },
   {
    "rank": 20,
    "song_id": "602377105",
    "title": "만찬가",
    "artist": "태연 (TAEYEON)",
-   "likes": 59818
+   "likes": 59880
   },
   {
    "rank": 21,
-   "song_id": "601983813",
-   "title": "외사랑 (feat. 최유리)",
-   "artist": "진영 (GOT7)",
-   "likes": 32205
-  },
-  {
-   "rank": 22,
    "song_id": "32061975",
    "title": "어떻게 이별까지 사랑하겠어, 널 사랑하는 거지",
    "artist": "AKMU (악뮤)",
-   "likes": 497668
+   "likes": 497693
+  },
+  {
+   "rank": 22,
+   "song_id": "601983813",
+   "title": "외사랑 (feat. 최유리)",
+   "artist": "진영 (GOT7)",
+   "likes": 32507
   },
   {
    "rank": 23,
-   "song_id": "600287375",
-   "title": "Good Goodbye",
-   "artist": "화사 (HWASA)",
-   "likes": 128499
-  },
-  {
-   "rank": 24,
-   "song_id": "4446485",
-   "title": "너의 모든 순간",
-   "artist": "성시경",
-   "likes": 328677
-  },
-  {
-   "rank": 25,
-   "song_id": "601899271",
-   "title": "It′s Me",
-   "artist": "아일릿(ILLIT)",
-   "likes": 63972
-  },
-  {
-   "rank": 26,
-   "song_id": "36730261",
-   "title": "사랑하게 될 거야",
-   "artist": "한로로",
-   "likes": 154110
-  },
-  {
-   "rank": 27,
-   "song_id": "38104031",
-   "title": "내게 사랑이 뭐냐고 물어본다면",
-   "artist": "로이킴",
-   "likes": 107323
-  },
-  {
-   "rank": 28,
-   "song_id": "601719416",
-   "title": "기쁨, 슬픔, 아름다운 마음",
-   "artist": "AKMU (악뮤)",
-   "likes": 99626
-  },
-  {
-   "rank": 29,
    "song_id": "601719493",
    "title": "Runaway",
    "artist": "RESCENE (리센느)",
-   "likes": 54361
+   "likes": 54399
+  },
+  {
+   "rank": 24,
+   "song_id": "601899271",
+   "title": "It′s Me",
+   "artist": "아일릿(ILLIT)",
+   "likes": 64013
+  },
+  {
+   "rank": 25,
+   "song_id": "600287375",
+   "title": "Good Goodbye",
+   "artist": "화사 (HWASA)",
+   "likes": 128525
+  },
+  {
+   "rank": 26,
+   "song_id": "4446485",
+   "title": "너의 모든 순간",
+   "artist": "성시경",
+   "likes": 328715
+  },
+  {
+   "rank": 27,
+   "song_id": "36730261",
+   "title": "사랑하게 될 거야",
+   "artist": "한로로",
+   "likes": 154144
+  },
+  {
+   "rank": 28,
+   "song_id": "38104031",
+   "title": "내게 사랑이 뭐냐고 물어본다면",
+   "artist": "로이킴",
+   "likes": 107357
+  },
+  {
+   "rank": 29,
+   "song_id": "601719416",
+   "title": "기쁨, 슬픔, 아름다운 마음",
+   "artist": "AKMU (악뮤)",
+   "likes": 99669
   },
   {
    "rank": 30,
-   "song_id": "39504779",
-   "title": "0+0",
-   "artist": "한로로",
-   "likes": 130211
-  },
-  {
-   "rank": 31,
-   "song_id": "33411344",
-   "title": "봄 내음보다 너를",
-   "artist": "김나영",
-   "likes": 149634
-  },
-  {
-   "rank": 32,
    "song_id": "4352438",
    "title": "첫 눈",
    "artist": "EXO",
-   "likes": 322416
+   "likes": 322501
   },
   {
-   "rank": 33,
-   "song_id": "38733032",
-   "title": "어제보다 슬픈 오늘",
-   "artist": "우디 (Woody)",
-   "likes": 93701
+   "rank": 31,
+   "song_id": "39504779",
+   "title": "0+0",
+   "artist": "한로로",
+   "likes": 130246
   },
   {
-   "rank": 34,
-   "song_id": "600299706",
-   "title": "타임캡슐",
-   "artist": "다비치",
-   "likes": 81935
-  },
-  {
-   "rank": 35,
-   "song_id": "37473973",
-   "title": "Popcorn",
-   "artist": "도경수(D.O.)",
-   "likes": 100484
-  },
-  {
-   "rank": 36,
+   "rank": 32,
    "song_id": "601479669",
    "title": "캐치 캐치",
    "artist": "YENA (최예나)",
-   "likes": 55915
+   "likes": 55936
   },
   {
-   "rank": 37,
+   "rank": 33,
+   "song_id": "37928383",
+   "title": "Pinball",
+   "artist": "RESCENE (리센느)",
+   "likes": 48349
+  },
+  {
+   "rank": 34,
    "song_id": "602115220",
    "title": "LEMONADE",
    "artist": "aespa",
-   "likes": 63244
+   "likes": 63259
   },
   {
-   "rank": 38,
-   "song_id": "602839323",
-   "title": "BiiiG",
-   "artist": "BIGBANG (빅뱅)",
-   "likes": 60127
-  },
-  {
-   "rank": 39,
-   "song_id": "38242510",
-   "title": "HOME SWEET HOME (feat. 태양, 대성)",
-   "artist": "G-DRAGON",
-   "likes": 235366
-  },
-  {
-   "rank": 40,
+   "rank": 35,
    "song_id": "601332163",
    "title": "RUDE!",
    "artist": "Hearts2Hearts (하츠투하츠)",
-   "likes": 79623
+   "likes": 79636
+  },
+  {
+   "rank": 36,
+   "song_id": "37473973",
+   "title": "Popcorn",
+   "artist": "도경수(D.O.)",
+   "likes": 100515
+  },
+  {
+   "rank": 37,
+   "song_id": "38242510",
+   "title": "HOME SWEET HOME (feat. 태양, 대성)",
+   "artist": "G-DRAGON",
+   "likes": 235379
+  },
+  {
+   "rank": 38,
+   "song_id": "33411344",
+   "title": "봄 내음보다 너를",
+   "artist": "김나영",
+   "likes": 149677
+  },
+  {
+   "rank": 39,
+   "song_id": "38733032",
+   "title": "어제보다 슬픈 오늘",
+   "artist": "우디 (Woody)",
+   "likes": 93721
+  },
+  {
+   "rank": 40,
+   "song_id": "601879407",
+   "title": "Heavy Serenade",
+   "artist": "NMIXX",
+   "likes": 62552
   },
   {
    "rank": 41,
-   "song_id": "34061322",
-   "title": "사랑은 늘 도망가",
-   "artist": "임영웅",
-   "likes": 241999
+   "song_id": "600299706",
+   "title": "타임캡슐",
+   "artist": "다비치",
+   "likes": 81963
   },
   {
    "rank": 42,
-   "song_id": "37228861",
-   "title": "천상연",
-   "artist": "이창섭",
-   "likes": 153114
+   "song_id": "34061322",
+   "title": "사랑은 늘 도망가",
+   "artist": "임영웅",
+   "likes": 242019
   },
   {
    "rank": 43,
-   "song_id": "30962526",
-   "title": "모든 날, 모든 순간 (Every day, Every Moment)",
-   "artist": "폴킴",
-   "likes": 431501
+   "song_id": "602839323",
+   "title": "BiiiG",
+   "artist": "BIGBANG (빅뱅)",
+   "likes": 60138
   },
   {
    "rank": 44,
    "song_id": "36699489",
    "title": "그대만 있다면 (여름날 우리 X 너드커넥션 (Nerd Connection))",
    "artist": "너드커넥션 (Nerd Connection)",
-   "likes": 182819
+   "likes": 182846
   },
   {
    "rank": 45,
-   "song_id": "37928383",
-   "title": "Pinball",
-   "artist": "RESCENE (리센느)",
-   "likes": 48323
+   "song_id": "37228861",
+   "title": "천상연",
+   "artist": "이창섭",
+   "likes": 153142
   },
   {
    "rank": 46,
-   "song_id": "601879407",
-   "title": "Heavy Serenade",
-   "artist": "NMIXX",
-   "likes": 62451
-  },
-  {
-   "rank": 47,
-   "song_id": "603712833",
-   "title": "Finest Thing",
-   "artist": "RESCENE (리센느)",
-   "likes": 37597
-  },
-  {
-   "rank": 48,
-   "song_id": "37390939",
-   "title": "소나기",
-   "artist": "이클립스 (ECLIPSE)",
-   "likes": 203227
-  },
-  {
-   "rank": 49,
-   "song_id": "38429074",
-   "title": "모르시나요(PROD.로코베리)",
-   "artist": "조째즈",
-   "likes": 112563
-  },
-  {
-   "rank": 50,
    "song_id": "600243411",
    "title": "Blue Valentine",
    "artist": "NMIXX",
-   "likes": 124644
+   "likes": 124671
   },
   {
-   "rank": 51,
-   "song_id": "600791038",
-   "title": "이 밤을 빌려 말해요",
-   "artist": "PLAVE",
-   "likes": 41102
+   "rank": 47,
+   "song_id": "30962526",
+   "title": "모든 날, 모든 순간 (Every day, Every Moment)",
+   "artist": "폴킴",
+   "likes": 431534
   },
   {
-   "rank": 52,
-   "song_id": "601719413",
-   "title": "소문의 낙원",
-   "artist": "AKMU (악뮤)",
-   "likes": 94055
-  },
-  {
-   "rank": 53,
+   "rank": 48,
    "song_id": "603712836",
    "title": "MEME",
    "artist": "RESCENE (리센느)",
-   "likes": 33872
+   "likes": 33890
   },
   {
-   "rank": 54,
-   "song_id": "34360855",
-   "title": "눈이 오잖아(Feat.헤이즈)",
-   "artist": "이무진",
-   "likes": 177039
+   "rank": 49,
+   "song_id": "600791038",
+   "title": "이 밤을 빌려 말해요",
+   "artist": "PLAVE",
+   "likes": 41117
   },
   {
-   "rank": 55,
-   "song_id": "30244931",
-   "title": "봄날",
-   "artist": "방탄소년단",
-   "likes": 497248
-  },
-  {
-   "rank": 56,
-   "song_id": "31666417",
-   "title": "주저하는 연인들을 위해",
-   "artist": "잔나비",
-   "likes": 454178
-  },
-  {
-   "rank": 57,
-   "song_id": "36382580",
-   "title": "헤어지자 말해요",
-   "artist": "박재정",
-   "likes": 198104
-  },
-  {
-   "rank": 58,
-   "song_id": "602939768",
-   "title": "노스탈지아",
-   "artist": "BIG Naughty (서동현)",
-   "likes": 42670
-  },
-  {
-   "rank": 59,
-   "song_id": "38071559",
-   "title": "청춘만화",
-   "artist": "이무진",
-   "likes": 110869
-  },
-  {
-   "rank": 60,
+   "rank": 50,
    "song_id": "36617841",
    "title": "Seven (feat. Latto) - Clean Ver.",
    "artist": "정국",
-   "likes": 235841
+   "likes": 235853
   },
   {
-   "rank": 61,
-   "song_id": "33241003",
-   "title": "그대 작은 나의 세상이 되어",
-   "artist": "카더가든",
-   "likes": 92143
+   "rank": 51,
+   "song_id": "37390939",
+   "title": "소나기",
+   "artist": "이클립스 (ECLIPSE)",
+   "likes": 203247
   },
   {
-   "rank": 62,
+   "rank": 52,
+   "song_id": "603712833",
+   "title": "Finest Thing",
+   "artist": "RESCENE (리센느)",
+   "likes": 37625
+  },
+  {
+   "rank": 53,
+   "song_id": "30244931",
+   "title": "봄날",
+   "artist": "방탄소년단",
+   "likes": 497262
+  },
+  {
+   "rank": 54,
    "song_id": "603712837",
    "title": "Dragon",
    "artist": "RESCENE (리센느)",
-   "likes": 32973
+   "likes": 32996
   },
   {
-   "rank": 63,
-   "song_id": "39307948",
-   "title": "멸종위기사랑",
-   "artist": "이찬혁",
-   "likes": 110277
+   "rank": 55,
+   "song_id": "38429074",
+   "title": "모르시나요(PROD.로코베리)",
+   "artist": "조째즈",
+   "likes": 112583
   },
   {
-   "rank": 64,
+   "rank": 56,
+   "song_id": "34360855",
+   "title": "눈이 오잖아(Feat.헤이즈)",
+   "artist": "이무진",
+   "likes": 177121
+  },
+  {
+   "rank": 57,
+   "song_id": "602939768",
+   "title": "노스탈지아",
+   "artist": "BIG Naughty (서동현)",
+   "likes": 42706
+  },
+  {
+   "rank": 58,
+   "song_id": "31666417",
+   "title": "주저하는 연인들을 위해",
+   "artist": "잔나비",
+   "likes": 454206
+  },
+  {
+   "rank": 59,
+   "song_id": "601719413",
+   "title": "소문의 낙원",
+   "artist": "AKMU (악뮤)",
+   "likes": 94075
+  },
+  {
+   "rank": 60,
    "song_id": "38300904",
    "title": "toxic till the end",
    "artist": "로제 (ROSÉ)",
-   "likes": 164809
+   "likes": 164826
+  },
+  {
+   "rank": 61,
+   "song_id": "38071559",
+   "title": "청춘만화",
+   "artist": "이무진",
+   "likes": 110909
+  },
+  {
+   "rank": 62,
+   "song_id": "36382580",
+   "title": "헤어지자 말해요",
+   "artist": "박재정",
+   "likes": 198123
+  },
+  {
+   "rank": 63,
+   "song_id": "33241003",
+   "title": "그대 작은 나의 세상이 되어",
+   "artist": "카더가든",
+   "likes": 92152
+  },
+  {
+   "rank": 64,
+   "song_id": "39307948",
+   "title": "멸종위기사랑",
+   "artist": "이찬혁",
+   "likes": 110298
   },
   {
    "rank": 65,
-   "song_id": "602951446",
-   "title": "또또",
-   "artist": "임영웅",
-   "likes": 35076
-  },
-  {
-   "rank": 66,
-   "song_id": "34908740",
-   "title": "우리들의 블루스",
-   "artist": "임영웅",
-   "likes": 130137
-  },
-  {
-   "rank": 67,
-   "song_id": "38123338",
-   "title": "나는 반딧불",
-   "artist": "황가람",
-   "likes": 161852
-  },
-  {
-   "rank": 68,
    "song_id": "601555642",
    "title": "SWIM",
    "artist": "방탄소년단",
-   "likes": 65524
+   "likes": 65527
   },
   {
-   "rank": 69,
+   "rank": 66,
    "song_id": "32872978",
    "title": "Dynamite",
    "artist": "방탄소년단",
-   "likes": 457092
+   "likes": 457100
   },
   {
-   "rank": 70,
-   "song_id": "37145732",
-   "title": "Love wins all",
-   "artist": "아이유",
-   "likes": 228339
-  },
-  {
-   "rank": 71,
-   "song_id": "31927275",
-   "title": "한 페이지가 될 수 있게",
-   "artist": "DAY6 (데이식스)",
-   "likes": 372137
-  },
-  {
-   "rank": 72,
+   "rank": 67,
    "song_id": "601013499",
    "title": "404 (New Era)",
    "artist": "KiiiKiii (키키)",
-   "likes": 75314
+   "likes": 75336
   },
   {
-   "rank": 73,
-   "song_id": "38626852",
-   "title": "너에게 닿기를",
-   "artist": "10CM",
-   "likes": 158233
-  },
-  {
-   "rank": 74,
+   "rank": 68,
    "song_id": "601237102",
    "title": "BANG BANG",
    "artist": "IVE (아이브)",
-   "likes": 71089
+   "likes": 71099
   },
   {
-   "rank": 75,
-   "song_id": "37375706",
-   "title": "청혼하지 않을 이유를 못 찾았어",
-   "artist": "이무진",
-   "likes": 80411
+   "rank": 69,
+   "song_id": "34908740",
+   "title": "우리들의 블루스",
+   "artist": "임영웅",
+   "likes": 130143
   },
   {
-   "rank": 76,
-   "song_id": "603801191",
-   "title": "Angel Bite",
-   "artist": "투모로우바이투게더",
-   "likes": 19177
+   "rank": 70,
+   "song_id": "31927275",
+   "title": "한 페이지가 될 수 있게",
+   "artist": "DAY6 (데이식스)",
+   "likes": 372150
   },
   {
-   "rank": 77,
+   "rank": 71,
    "song_id": "38123332",
    "title": "Whiplash",
    "artist": "aespa",
-   "likes": 157420
+   "likes": 157431
   },
   {
-   "rank": 78,
+   "rank": 72,
+   "song_id": "38626852",
+   "title": "너에게 닿기를",
+   "artist": "10CM",
+   "likes": 158259
+  },
+  {
+   "rank": 73,
+   "song_id": "603801191",
+   "title": "Angel Bite",
+   "artist": "투모로우바이투게더",
+   "likes": 19305
+  },
+  {
+   "rank": 74,
+   "song_id": "37375706",
+   "title": "청혼하지 않을 이유를 못 찾았어",
+   "artist": "이무진",
+   "likes": 80445
+  },
+  {
+   "rank": 75,
+   "song_id": "37145732",
+   "title": "Love wins all",
+   "artist": "아이유",
+   "likes": 228355
+  },
+  {
+   "rank": 76,
+   "song_id": "38123338",
+   "title": "나는 반딧불",
+   "artist": "황가람",
+   "likes": 161862
+  },
+  {
+   "rank": 77,
    "song_id": "34657844",
    "title": "사랑인가 봐",
    "artist": "멜로망스",
-   "likes": 241616
+   "likes": 241644
+  },
+  {
+   "rank": 78,
+   "song_id": "603339939",
+   "title": "Star Trace",
+   "artist": "PLAVE",
+   "likes": 33223
   },
   {
    "rank": 79,
-   "song_id": "30232719",
-   "title": "예뻤어",
-   "artist": "DAY6 (데이식스)",
-   "likes": 381578
+   "song_id": "602951446",
+   "title": "또또",
+   "artist": "임영웅",
+   "likes": 35088
   },
   {
    "rank": 80,
    "song_id": "603175883",
    "title": "CRASH",
    "artist": "ALLDAY PROJECT",
-   "likes": 20055
+   "likes": 20096
   },
   {
    "rank": 81,
-   "song_id": "33496587",
-   "title": "다정히 내 이름을 부르면",
-   "artist": "경서예지, 전건호",
-   "likes": 226854
+   "song_id": "30232719",
+   "title": "예뻤어",
+   "artist": "DAY6 (데이식스)",
+   "likes": 381598
   },
   {
    "rank": 82,
-   "song_id": "39765727",
-   "title": "순간을 영원처럼",
-   "artist": "임영웅",
-   "likes": 55400
+   "song_id": "37140709",
+   "title": "첫 만남은 계획대로 되지 않아",
+   "artist": "TWS (투어스)",
+   "likes": 179569
   },
   {
    "rank": 83,
    "song_id": "39298775",
    "title": "뛰어(JUMP)",
    "artist": "BLACKPINK",
-   "likes": 101188
+   "likes": 101200
   },
   {
    "rank": 84,
-   "song_id": "603052340",
-   "title": "Dear my crazy soulmate",
-   "artist": "아이유",
-   "likes": 36415
+   "song_id": "33496587",
+   "title": "다정히 내 이름을 부르면",
+   "artist": "경서예지, 전건호",
+   "likes": 226859
   },
   {
    "rank": 85,
-   "song_id": "603339939",
-   "title": "Star Trace",
-   "artist": "PLAVE",
-   "likes": 33215
-  },
-  {
-   "rank": 86,
-   "song_id": "37140709",
-   "title": "첫 만남은 계획대로 되지 않아",
-   "artist": "TWS (투어스)",
-   "likes": 179551
-  },
-  {
-   "rank": 87,
    "song_id": "37323944",
    "title": "HAPPY",
    "artist": "DAY6 (데이식스)",
-   "likes": 220225
+   "likes": 220245
+  },
+  {
+   "rank": 86,
+   "song_id": "602313594",
+   "title": "Lemon Tang",
+   "artist": "Hearts2Hearts (하츠투하츠)",
+   "likes": 38127
+  },
+  {
+   "rank": 87,
+   "song_id": "603052340",
+   "title": "Dear my crazy soulmate",
+   "artist": "아이유",
+   "likes": 36449
   },
   {
    "rank": 88,
    "song_id": "34753369",
    "title": "입춘",
    "artist": "한로로",
-   "likes": 89183
+   "likes": 89216
   },
   {
    "rank": 89,
-   "song_id": "14776",
-   "title": "All I Want for Christmas Is You",
-   "artist": "Mariah Carey",
-   "likes": 248788
+   "song_id": "39765727",
+   "title": "순간을 영원처럼",
+   "artist": "임영웅",
+   "likes": 55412
   },
   {
    "rank": 90,
    "song_id": "37323943",
    "title": "Welcome to the Show",
    "artist": "DAY6 (데이식스)",
-   "likes": 204763
+   "likes": 204786
   },
   {
    "rank": 91,
-   "song_id": "39166708",
-   "title": "Golden",
-   "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
-   "likes": 193740
-  },
-  {
-   "rank": 92,
-   "song_id": "38629386",
-   "title": "like JENNIE",
-   "artist": "제니 (JENNIE)",
-   "likes": 114708
-  },
-  {
-   "rank": 93,
-   "song_id": "602313594",
-   "title": "Lemon Tang",
-   "artist": "Hearts2Hearts (하츠투하츠)",
-   "likes": 38106
-  },
-  {
-   "rank": 94,
-   "song_id": "37901626",
-   "title": "Die With A Smile",
-   "artist": "Lady Gaga, Bruno Mars",
-   "likes": 145213
-  },
-  {
-   "rank": 95,
-   "song_id": "602732384",
-   "title": "Pop Off Pop Off",
-   "artist": "KiiiKiii (키키)",
-   "likes": 28224
-  },
-  {
-   "rank": 96,
-   "song_id": "38120327",
-   "title": "APT.",
-   "artist": "로제 (ROSÉ), Bruno Mars",
-   "likes": 223119
-  },
-  {
-   "rank": 97,
    "song_id": "38426197",
    "title": "오늘만 I LOVE YOU",
    "artist": "BOYNEXTDOOR",
-   "likes": 192497
+   "likes": 192507
+  },
+  {
+   "rank": 92,
+   "song_id": "602732384",
+   "title": "Pop Off Pop Off",
+   "artist": "KiiiKiii (키키)",
+   "likes": 28240
+  },
+  {
+   "rank": 93,
+   "song_id": "38629386",
+   "title": "like JENNIE",
+   "artist": "제니 (JENNIE)",
+   "likes": 114726
+  },
+  {
+   "rank": 94,
+   "song_id": "39166708",
+   "title": "Golden",
+   "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
+   "likes": 193744
+  },
+  {
+   "rank": 95,
+   "song_id": "38120327",
+   "title": "APT.",
+   "artist": "로제 (ROSÉ), Bruno Mars",
+   "likes": 223122
+  },
+  {
+   "rank": 96,
+   "song_id": "14776",
+   "title": "All I Want for Christmas Is You",
+   "artist": "Mariah Carey",
+   "likes": 248852
+  },
+  {
+   "rank": 97,
+   "song_id": "603813508",
+   "title": "REBELS",
+   "artist": "이세계아이돌 (ISEGYE IDOL)",
+   "likes": 10369
   },
   {
    "rank": 98,
-   "song_id": "602940179",
-   "title": "Skibidi",
-   "artist": "소녀시대-효리수 (Girls' Generation-HRS)",
-   "likes": 21128
+   "song_id": "37901626",
+   "title": "Die With A Smile",
+   "artist": "Lady Gaga, Bruno Mars",
+   "likes": 145240
   },
   {
    "rank": 99,
-   "song_id": "602951447",
-   "title": "부디 행복해질 것",
-   "artist": "임영웅",
-   "likes": 30983
+   "song_id": "602940179",
+   "title": "Skibidi",
+   "artist": "소녀시대-효리수 (Girls' Generation-HRS)",
+   "likes": 21139
   },
   {
    "rank": 100,
-   "song_id": "602552833",
-   "title": "여름아 부탁해",
-   "artist": "볼빨간사춘기",
-   "likes": 32253
+   "song_id": "604232619",
+   "title": "ZOOM",
+   "artist": "하데스(HADES)",
+   "likes": 3163
   }
  ]
 }
